@@ -1,0 +1,201 @@
+\section{Matériels et Méthodes}
+    \subsection{Modèles utilisés}
+        \par{
+            Les modèles GlycanAA, Gifflar et GlycanGT ont été comparé dans ce projet.
+        }
+        
+        \subsubsection{GlycanAA}
+            \par{
+                GlycanAA (\textit{All-Atom Glycan Modeling}) est un GNN qui représente les glycannes en prenant en compte leur structure atomique et leur organisation globale en monosaccharides. Il représente chaque glycanne sous la forme d'un graphe hétérogène composé de deux types de nœuds, c'est-à-dire les atomes lourds (non hydrogène) et les monosaccharides. Il définit également trois types de relations qui sont les liaisons covalentes, les relations entre chaque atome et son monosaccharide auquel il appartient, et les liaisons glycosidiques entre les monosaccharides. Ces dernières gardent les informations relatives à leur nature et à leur configuration.
+            }
+
+            \begin{figure}[h!]
+                \centering
+                \includegraphics[scale=0.5]{figures/glycanaa.png}
+                \caption{
+                    (a) GlycanAA représente un glycan sous la forme d'un graphe hétérogène à l'échelle atomique, composé de nœuds représentant les atomes et les monosaccharides, ainsi que de différents types d'arêtes reliant ces nœuds. (b) À partir de cette représentation, GlycanAA modélise les interactions atome-atome, atome-monosaccharide et monosaccharide-monosaccharide par \textit{message passing} hiérarchique.
+                }
+                \label{fig:glycanaa}
+            \end{figure}
+                    
+            \par{
+                L'encodage se fait par un mécanisme de \textit{message passing} hiérarchique, basé sur des convolutions de graphes relationnelles (\textit{Relational Graph Convolution} ou RGConv). L'information est propagée successivement d'abord entre les atomes, puis entre les atomes et les monosaccharides, et pour finir entre les monosaccharides. Cette structure permet de construire une représentation gardant les caractéristiques locales et la structure globale des glycannes.
+            }
+            \par{
+                Le modèle utilisé dans le projet se nomme PreGlycanAA, qui est une version pré-entrainable du modèle. L'apprentissage est auto-supervisé en masquant aléatoirement certains atomes et certains monosaccharides, puis à demander au modèle de retrouver leurs identités à partir du contexte structural. C'est en utilisant ce modèle plutôt que GlycanAA qu'on extrait les \textit{embeddings} des glycannes.
+            }
+        \newpage
+        \subsubsection{GIFFLAR}
+            \par{
+                GIFFLAR (\textit{Glycan Informed Foundational Framework for Learning Abstract Representations}) est un modèle qui représente les différents niveaux structuraux des glycannes, d'abord au niveau des atomes, puis des liaisons chimiques et puis des monosaccharides. Cette organisation permet de conserver les relations entre les atomes constituant chaque monosaccharide, les liaisons chimiques et les branchements de la structure globale.
+            }
+
+            \begin{figure}[h!]
+                \centering
+                \includegraphics[scale=0.5]{figures/gifflar.png}
+                \caption{
+                    Représentation du lactose en trois niveaux. La figure A présente la formule chimique. La figure B représente le graphe des atomes. La figure C montre les différents éléments de sa structure. Les cellules en bleu représentent les atomes, les cellules en orange représentent les liaisons entre les atomes et les cellules en vert représentent les monosaccharides dans leur intégralité.
+                }
+                \label{fig:gifflar}
+            \end{figure}
+            \newpage
+            \par{
+                L'apprentissage est supervisé et se base sur un mécanisme de \textit{higher-order message passing} qui récupère les informations provenant des éléments voisins, que ce soit au sein d'un même niveau ou entre différents niveaux de représentation. Les représentations obtenues pour les différents éléments sont ensuite moyennés (\textit{mean pooling}) pour produire un vecteur unique par glycanne. 
+            }
+            
+        \subsubsection{GlycanGT}
+            \par{
+                GlycanGT (\textit{Glycan Graph Transformer}) est une architecture reposant sur les Transformers adaptée à la représentation des structures de glycannes sous forme de graphes. Il utilise un mécanisme d'attention (\textit{self-attention}) permettant de modéliser directement les relations entre les différents éléments du graphe.
+            }
+            \par{
+                Les glycannes sont représentés par leurs monosaccharides qui correspondent aux nœuds du graphe et par leurs liaisons glycosidiques qui correspondent aux arêtes. Ces deux éléments sont distingu. Les nœuds et les arêtes sont représentés sous forme vectorielle et sont ensuite traités par plusieurs couches de Transformer.
+            }
+            \begin{figure}[h!]
+                \centering
+                \includegraphics[scale=0.8]{figures/glycangt.jpg}
+                \caption{
+                    Les glycannes sont représentés sous forme de graphes dans lesquels les monosaccharides correspondent à des tokens de nœuds et les liaisons à des tokens d'arêtes. Ces tokens sont traités par un \textit{Tokenized Graph Transformer} (TokenGT). L'embedding de chaque token est construit comme la somme de trois éléments : (1) les embeddings des tokens, (2) les identifiants des nœuds et (3) les identifiants de type, indiquant si un token correspond à un nœud ou à une arête. Les embeddings sont ensuite transmis aux couches de l'encodeur Transformer afin d'apprendre des représentations des graphes de glycannes.
+                }
+                \label{fig:glycangt}
+            \end{figure}
+            \par{
+                C'est un modèle auto-supervisé car une partie des nœuds et des arêtes sont masqués, puis le modèle doit retrouver les éléments manquants en utilisant les informations présentes dans le reste du graphe. Cela permet d'apprendre les relations structurales à différents niveaux.
+            }
+
+    \subsection{Jeux de données utilisés}
+        \par{
+            Le jeu d'entraînement utilisé dans ce projet a été constitué par Tancrède Salotti. Les glycannes de ce jeu proviennent de la base de données Glycosmos, dont les glycannes avec des notations IUPAC et WURCS ambigus ainsi que les doublons ont été retirés. Au total le jeu de données d'entraînement compte donc 73 774 glycannes.
+        }
+
+        \begin{figure}[h!]
+            \centering
+            \includegraphics[scale=0.6]{figures/train_majority_0.5.png}
+            \caption{
+                Les 15 monosaccharides majoritaires (à 50\%) des glycannes du jeu de données d'entraînement. Le glucose est majoritaire dans 43.7\% des glycannes, suivi du mannose à 5.2\% et du galactose à 5.2\%
+            }
+            \label{fig:train_majority_0.5}
+        \end{figure}
+
+        \par{
+            Les jeux de données d'évaluation proviennent du benchmark GlycanML. Ces derniers ont été filtrés en retirant les glycannes dont l'IUPAC ne pouvait pas être reconnu par la bibliothèque GlyLES, qui utilisé pour construire des graphes de glycannes par le modèle Gifflar. Il y a donc un jeu de données pour la prédiction taxonomique (9 266 glycannes annotés uniques reconnaissables par GlyLES), pour la prédiciton des propriétés (immunogénicité avec 1 061 et glycosilation avec 1 541 glycannes annotés uniques reconnaissables par GlyLES) et pour la prédiction des intéractions protéine-glycanne (875 glycannes uniques reconnaissables par GlyLES et 1 392 protéines, pour un total de 555 707 intéractions rensignées).  Ainsi, les trois modèles ont été entraînés et évalués sur les mêmes jeux de données.
+        }
+
+        \begin{table}[h]
+            \centering
+            \begin{tabular}{cccc}
+                \toprule
+                Protéine & Code PDB & Résolution & Chaînes\\
+                \midrule
+                P63\_HUMAN & 6FGN & RMN & A \\
+                P63\_HUMAN & 2RMN & RMN & A \\
+                P53\_HUMAN & 5XZC & Electron microscope & B/C/D/E \\
+                P63\_HUMAN \& P73\_HUMAN & 2NB1 & RMN & A/C \\
+                P63\_HUMAN & 1RG6 & RMN & A \\
+                P63\_HUMAN & 6RU7 & X-ray & E/F/G/H  \\
+                \bottomrule
+            \end{tabular}
+            \caption{Répartition du jeu de donnée}
+            \label{tab:tsupports}
+        \end{table}
+
+        \par{
+            Le jeu de données GlycanML dédié à la prédiction des interactions protéine-glycane a également été modifié en remplaçant les Z-scores par des catégories, transformant ainsi le problème de régression initial en un problème de classification. Quatre catégories sont définies pour caractériser l'interaction entre une protéine et un glycane : \textit{no\_or\_low\_signal} pour les Z-scores appartenant à l'intervalle $]-\infty, 0]$, \textit{weak\_interaction} pour ceux appartenant à $]0, 1]$, \textit{moderate\_interaction} pour ceux appartenant à $]1, 2]$ et \textit{strong\_interaction} pour ceux appartenant à $]2, +\infty[$.
+        }
+
+        \begin{figure}[h]
+            \centering
+        
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/class_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {A};
+                \end{tikzpicture}
+            \end{minipage}
+            \hfill
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/domain_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {B};
+                \end{tikzpicture}
+            \end{minipage}
+            
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/family_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {C};
+                \end{tikzpicture}
+            \end{minipage}
+            \hfill
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/genus_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {D};
+                \end{tikzpicture}
+            \end{minipage}
+        
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/kingdom_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {E};
+                \end{tikzpicture}
+            \end{minipage}
+            \hfill
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/order_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {F};
+                \end{tikzpicture}
+            \end{minipage}
+        
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/phylum_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {G};
+                \end{tikzpicture}
+            \end{minipage}
+            \hfill
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/label_distributions/species_top15.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {H};
+                \end{tikzpicture}
+            \end{minipage}
+        
+        \end{figure}
+
+    \subsection{Méthode d'évaluation}
+        \par{
+            Afin d'évaluer la quantité d'information capturée par les embeddings produit par les différents modèles, un réseau de neuronnes très simpliste a été utilisé sur les différentes tâches de prédiction. Pour les intéractions protéine-glycanne, les embeddings des protéines de GlycanML ont été extrait avec un modèle ESM-C pré-entraîné avec 300 millions de paramètres. Ces embeddings ont été concaténés avec ceux des glycannes et normalisées afin de prédire les intéractions. 
+        }

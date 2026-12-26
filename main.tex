@@ -1,0 +1,117 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+\addbibresource{content/references.bib}
+\usepackage{ragged2e}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{etoc}
+\usepackage{newtxtext,newtxmath} % meilleure Times
+\usepackage{geometry}
+\geometry{margin=2cm}
+
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{graphicx}
+\usepackage{caption}
+\captionsetup{font=small}
+
+\usepackage{lipsum}
+
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\usepackage[percent]{overpic}
+\usepackage{tikz}
+\setlength\parindent{24pt}
+
+\usepackage{booktabs}
+
+\definecolor{font_red}{RGB}{130, 53, 76}
+\titleformat{\section}
+{\color{font_red}\Large\bfseries}
+{\thesection}  % numérotation
+{1em}          % espace entre numéro et titre
+{}             % code avant le titre
+
+\titleformat{\subsection}
+  {\color{font_red}\large\bfseries}
+  {\thesubsection}
+  {1em}
+  {}
+
+\titleformat{\subsubsection}
+  {\color{font_red}\normalsize\bfseries}
+  {\thesubsubsection}
+  {1em}
+  {}
+\etocsettocstyle{\color{font_red}}{}
+
+\justifying
+
+\begin{document}
+
+% ================= PAGE DE GARDE =================
+\begin{titlepage}
+\centering
+\Large{Université Paris-Cité}
+\vfill
+\vfill
+
+{\LARGE \textbf{\textcolor{font_red}{Apprentissage de représentations structurales des glycannes par réseaux de neurones sur graphes et prédiction de leurs propriétés biologiques}}} \\
+\vfill
+\large{Rapport de projet long} \\
+\vfill
+
+% Bas de page gauche / droite
+\noindent
+\begin{minipage}[b]{0.48\textwidth}
+    \raggedright
+    \textbf{\textcolor{font_red}{Étudiant :}}\\
+    Mike FU \\
+    M2 BI, 2026-2027
+\end{minipage}
+\hfill
+    \begin{minipage}[b]{0.48\textwidth}
+    \raggedleft
+    \textbf{\textcolor{font_red}{Tuteurs :}}\\
+    Tatiana Galochkina \& Yasser Mohseni \\
+    Equipe DSIMB
+\end{minipage}
+
+\end{titlepage}
+
+\pagenumbering{gobble}
+
+% ================= SOMMAIRE =================
+\vspace{2em}
+\tableofcontents
+\newpage
+
+% ================= CONTENU =================
+\pagenumbering{arabic}
+
+\input{content/introduction}
+\input{content/methodes}
+\input{content/resultats}
+\input{content/conclusion}
+
+\section{Références}
+
+{\small
+\setstretch{1}
+\printbibliography
+}
+% ================= RÉSUMÉS =================
+\newpage
+\pagenumbering{gobble}
+
+\input{content/resume}
+
+\end{document}
