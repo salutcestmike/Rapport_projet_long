@@ -1,7 +1,86 @@
 \section{Résultats et discussion}
-    \subsection{Extraction des \textit{embeddings} et comparaisons avec les distances de Weisfeiler-Lehman}
+    \subsection{Extraction des \textit{embeddings} et comparaison avec les distances de Weisfeiler-Lehman}
 
-    \subsection{Evaluation de la qualité des embeddings sur la prédiction des propriétés biologiques des glycannes}
+        \par{
+            Les \textit{embeddings} extraits ont été visualisés à l'aide d'une projection t-SNE, avec au préalable une réduction de dimension par analyse en composantes principales (PCA). La coloration des projections en fonction des monosaccharides majoritaires de chaque glycane montre que les glycans se regroupe selon leur composition. Cette observation suggère que les modèles capturent une partie de l'information liée à l'identité des monosaccharides qui composent les glycanes.
+        }
+
+        \begin{figure}[htbp]
+            \centering
+        
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/preglycanaa/glycanml_majority_0.5.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {A};
+                \end{tikzpicture}
+            \end{minipage}
+            \hfill
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/gifflar/glycanml_majority_0.5.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {B};
+                \end{tikzpicture}
+            \end{minipage}
+            \centering
+            \begin{minipage}{0.48\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/glycangt/glycanml_majority_0.5.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {C};
+                \end{tikzpicture}
+            \end{minipage}
+            \begin{minipage}{0.12\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/scale_glycanml_majority_0.5.png}};
+                \end{tikzpicture}
+            \end{minipage}
+            \caption{
+                Visualisation des projections t-SNE sur les \textit{embeddings} générés par chaque modèle en fonction du monosaccharide majoritaire de chaque glycane : (A) PreGlycanAA, (B) Gifflar et (C) GlycanGT.
+            }
+            \label{fig:glycanml_tnse}
+        \end{figure}
+
+        \par{
+            Pour d'évaluer la capacité des modèles à représenter les similarités entre glycanes, les distances cosinus entre chaque paire d'\textit{embeddings} ont été calculées. Les matrices de distances obtenues ont ensuite été comparées à des distances calculées directement à partir des graphes comme la distance de Weisfeiler-Lehman (WL).
+        }
+
+        \par{
+            Cette dernière permet de comparer deux graphes en analysant les étiquettes de leurs nœuds et les informations de leurs voisinages. Elle permet ainsi de caractériser les similarités et les différences topologiques entre les structures en prenant en compte l'organisation des monosaccharides et de leurs liaisons.
+        }
+
+        \par{
+            Ainsi, des tests de corrélation de Pearson et de Spearman ont été réalisés entre les matrices de distances cosinus et WL. Les corrélations sont modérées avec des coefficients autour de  0,35 et toutes significatives. Ces résultats suggèrent que les représentations apprises par les modèles gardent une certaine information structurelle même si elles ne capturent pas toutes les similarités mesurées par la distance WL.
+        }
+
+        \begin{table}[h]
+            \centering
+            \begin{tabular}{ccc}
+                \toprule
+                 & Spearman & Pearson \\
+                \midrule
+                PreGlycanAA vs WL  & 0.343 & 0.371 \\
+                Gifflar vs WL & 0.341 & 0.367 \\
+                GlycanGT vs WL & 0.314 & 0.353  \\
+                \bottomrule
+            \end{tabular}
+            \caption{Corrélations entre les distances cosinus des embeddings de chaque modèle et des distances WL sur les graphes des glycans.}
+            \label{tab:correlations}
+        \end{table}
+
+    \subsection{Evaluation de la qualité des embeddings sur la prédiction des propriétés biologiques des glycanes}
 
     \subsection{Analyse des jeux de données et améliorations}
         

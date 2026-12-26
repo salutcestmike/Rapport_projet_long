@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.26)  26 DEC 2026 13:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.26)  26 DEC 2026 15:08
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1042,7 +1042,7 @@ Package babel Info: 'french' activates 'french' shorthands.
 (babel)             Reported on input line 13.
  (/usr/local/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing data for 'english'
-(babel)             from babel-en.ini. Reported on input line 43.
+(babel)             from babel-en.ini. Reported on input line 46.
 )
 \openout1 = `main.aux'.
 
@@ -1304,55 +1304,75 @@ File: figures/train_majority_0.5.png Graphic file (type png)
 <use figures/train_majority_0.5.png>
 Package pdftex.def Info: figures/train_majority_0.5.png  used on input line 72.
 (pdftex.def)             Requested size: 428.8535pt x 255.54868pt.
- [4 <./figures/glycangt.jpg>] [5 <./figures/train_majority_0.5.png>]
-<figures/label_distributions/class_top15.png, id=137, 712.1004pt x 425.4294pt>
+ [4 <./figures/glycangt.jpg>]
+<figures/label_distributions/class_top15.png, id=129, 712.1004pt x 425.4294pt>
 File: figures/label_distributions/class_top15.png Graphic file (type png)
 <use figures/label_distributions/class_top15.png>
-Package pdftex.def Info: figures/label_distributions/class_top15.png  used on input line 112.
+Package pdftex.def Info: figures/label_distributions/class_top15.png  used on input line 94.
 (pdftex.def)             Requested size: 232.17242pt x 138.70433pt.
-<figures/label_distributions/domain_top15.png, id=138, 714.7503pt x 425.6703pt>
+<figures/label_distributions/domain_top15.png, id=130, 714.7503pt x 425.6703pt>
 File: figures/label_distributions/domain_top15.png Graphic file (type png)
 <use figures/label_distributions/domain_top15.png>
-Package pdftex.def Info: figures/label_distributions/domain_top15.png  used on input line 123.
+Package pdftex.def Info: figures/label_distributions/domain_top15.png  used on input line 105.
 (pdftex.def)             Requested size: 232.17242pt x 138.26976pt.
-<figures/label_distributions/family_top15.png, id=139, 712.1004pt x 425.6703pt>
+<figures/label_distributions/family_top15.png, id=131, 712.1004pt x 425.6703pt>
 File: figures/label_distributions/family_top15.png Graphic file (type png)
 <use figures/label_distributions/family_top15.png>
-Package pdftex.def Info: figures/label_distributions/family_top15.png  used on input line 134.
+Package pdftex.def Info: figures/label_distributions/family_top15.png  used on input line 117.
 (pdftex.def)             Requested size: 232.17242pt x 138.78287pt.
-<figures/label_distributions/genus_top15.png, id=140, 714.7503pt x 425.9112pt>
+<figures/label_distributions/genus_top15.png, id=132, 714.7503pt x 425.9112pt>
 File: figures/label_distributions/genus_top15.png Graphic file (type png)
 <use figures/label_distributions/genus_top15.png>
-Package pdftex.def Info: figures/label_distributions/genus_top15.png  used on input line 145.
+Package pdftex.def Info: figures/label_distributions/genus_top15.png  used on input line 128.
 (pdftex.def)             Requested size: 232.17242pt x 138.348pt.
-<figures/label_distributions/kingdom_top15.png, id=141, 714.7503pt x 425.4294pt>
+<figures/label_distributions/kingdom_top15.png, id=133, 714.7503pt x 425.4294pt>
 File: figures/label_distributions/kingdom_top15.png Graphic file (type png)
 <use figures/label_distributions/kingdom_top15.png>
-Package pdftex.def Info: figures/label_distributions/kingdom_top15.png  used on input line 156.
+Package pdftex.def Info: figures/label_distributions/kingdom_top15.png  used on input line 140.
 (pdftex.def)             Requested size: 232.17242pt x 138.1915pt.
-<figures/label_distributions/order_top15.png, id=142, 712.5822pt x 425.6703pt>
+<figures/label_distributions/order_top15.png, id=134, 712.5822pt x 425.6703pt>
 File: figures/label_distributions/order_top15.png Graphic file (type png)
 <use figures/label_distributions/order_top15.png>
-Package pdftex.def Info: figures/label_distributions/order_top15.png  used on input line 167.
+Package pdftex.def Info: figures/label_distributions/order_top15.png  used on input line 151.
 (pdftex.def)             Requested size: 232.17242pt x 138.68544pt.
-<figures/label_distributions/phylum_top15.png, id=143, 714.7503pt x 425.6703pt>
+<figures/label_distributions/phylum_top15.png, id=135, 714.7503pt x 425.6703pt>
 File: figures/label_distributions/phylum_top15.png Graphic file (type png)
 <use figures/label_distributions/phylum_top15.png>
-Package pdftex.def Info: figures/label_distributions/phylum_top15.png  used on input line 178.
+Package pdftex.def Info: figures/label_distributions/phylum_top15.png  used on input line 163.
 (pdftex.def)             Requested size: 232.17242pt x 138.26976pt.
-<figures/label_distributions/species_top15.png, id=144, 714.7503pt x 425.9112pt>
+<figures/label_distributions/species_top15.png, id=136, 714.7503pt x 425.9112pt>
 File: figures/label_distributions/species_top15.png Graphic file (type png)
 <use figures/label_distributions/species_top15.png>
-Package pdftex.def Info: figures/label_distributions/species_top15.png  used on input line 189.
+Package pdftex.def Info: figures/label_distributions/species_top15.png  used on input line 174.
 (pdftex.def)             Requested size: 232.17242pt x 138.348pt.
-) (./content/resultats.tex [6{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc} <./figures/label_distributions/class_top15.png> <./figures/label_distributions/domain_top15.png> <./figures/label_distributions/family_top15.png> <./figures/label_distributions/genus_top15.png> <./figures/label_distributions/kingdom_top15.png> <./figures/label_distributions/order_top15.png> <./figures/label_distributions/phylum_top15.png> <./figures/label_distributions/species_top15.png>]
+ [5{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc} <./figures/train_majority_0.5.png>] [6 <./figures/label_distributions/class_top15.png> <./figures/label_distributions/domain_top15.png> <./figures/label_distributions/family_top15.png> <./figures/label_distributions/genus_top15.png> <./figures/label_distributions/kingdom_top15.png> <./figures/label_distributions/order_top15.png> <./figures/label_distributions/phylum_top15.png> <./figures/label_distributions/species_top15.png>]) (./content/resultats.tex
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/it' will be
 (Font)              scaled to size 14.4pt on input line 2.
-) (./content/conclusion.tex)
+<figures/preglycanaa/glycanml_majority_0.5.png, id=163, 917.4275pt x 711.65875pt>
+File: figures/preglycanaa/glycanml_majority_0.5.png Graphic file (type png)
+<use figures/preglycanaa/glycanml_majority_0.5.png>
+Package pdftex.def Info: figures/preglycanaa/glycanml_majority_0.5.png  used on input line 15.
+(pdftex.def)             Requested size: 232.17242pt x 180.09691pt.
+<figures/gifflar/glycanml_majority_0.5.png, id=164, 917.4275pt x 711.65875pt>
+File: figures/gifflar/glycanml_majority_0.5.png Graphic file (type png)
+<use figures/gifflar/glycanml_majority_0.5.png>
+Package pdftex.def Info: figures/gifflar/glycanml_majority_0.5.png  used on input line 26.
+(pdftex.def)             Requested size: 232.17242pt x 180.09691pt.
+<figures/glycangt/glycanml_majority_0.5.png, id=165, 917.4275pt x 711.65875pt>
+File: figures/glycangt/glycanml_majority_0.5.png Graphic file (type png)
+<use figures/glycangt/glycanml_majority_0.5.png>
+Package pdftex.def Info: figures/glycangt/glycanml_majority_0.5.png  used on input line 37.
+(pdftex.def)             Requested size: 232.17242pt x 180.09691pt.
+<figures/scale_glycanml_majority_0.5.png, id=166, 169.63374pt x 463.7325pt>
+File: figures/scale_glycanml_majority_0.5.png Graphic file (type png)
+<use figures/scale_glycanml_majority_0.5.png>
+Package pdftex.def Info: figures/scale_glycanml_majority_0.5.png  used on input line 47.
+(pdftex.def)             Requested size: 58.04126pt x 158.66467pt.
+ [7] [8 <./figures/preglycanaa/glycanml_majority_0.5.png> <./figures/gifflar/glycanml_majority_0.5.png> <./figures/glycangt/glycanml_majority_0.5.png> <./figures/scale_glycanml_majority_0.5.png>]) (./content/conclusion.tex)
 
 LaTeX Warning: Empty bibliography on input line 109.
 
-[7] (./content/resume.tex)
+[9] (./content/resume.tex)
 pdfTeX warning (ext4): destination with the same identifier (name{page.}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
@@ -1363,24 +1383,24 @@ LaTeX2e <2026-11-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: CDB0B4A4D60E1DD0B2140BC62C288B84;3092.
+(rerunfilecheck)             Checksum: C296B143D6F483C6B05D25F397638CF9;3082.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 36912 strings out of 466867
- 688137 string characters out of 5400992
- 1609051 words of memory out of 5000000
- 65894 multiletter control sequences out of 15000+600000
+ 36947 strings out of 466867
+ 689598 string characters out of 5400992
+ 1608366 words of memory out of 5000000
+ 65923 multiletter control sequences out of 15000+600000
  684487 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 92i,10n,117p,1029b,2091s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 92i,10n,117p,1027b,2091s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmbi.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on build/main.pdf (10 pages, 2173549 bytes).
+Output written on build/main.pdf (12 pages, 2606541 bytes).
 PDF statistics:
- 213 PDF objects out of 1000 (max. 8388607)
- 161 compressed objects within 2 object streams
- 33 named destinations out of 1000 (max. 500000)
- 206 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 236 PDF objects out of 1000 (max. 8388607)
+ 174 compressed objects within 2 object streams
+ 39 named destinations out of 1000 (max. 500000)
+ 226 words of extra memory for PDF output out of 10000 (max. 10000000)
 
