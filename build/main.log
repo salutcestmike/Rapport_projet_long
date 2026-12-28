@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.26)  26 DEC 2026 15:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.26)  28 DEC 2026 19:50
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1042,7 +1042,7 @@ Package babel Info: 'french' activates 'french' shorthands.
 (babel)             Reported on input line 13.
  (/usr/local/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing data for 'english'
-(babel)             from babel-en.ini. Reported on input line 46.
+(babel)             from babel-en.ini. Reported on input line 48.
 )
 \openout1 = `main.aux'.
 
@@ -1368,7 +1368,11 @@ File: figures/scale_glycanml_majority_0.5.png Graphic file (type png)
 <use figures/scale_glycanml_majority_0.5.png>
 Package pdftex.def Info: figures/scale_glycanml_majority_0.5.png  used on input line 47.
 (pdftex.def)             Requested size: 58.04126pt x 158.66467pt.
- [7] [8 <./figures/preglycanaa/glycanml_majority_0.5.png> <./figures/gifflar/glycanml_majority_0.5.png> <./figures/glycangt/glycanml_majority_0.5.png> <./figures/scale_glycanml_majority_0.5.png>]) (./content/conclusion.tex)
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[7] [8 <./figures/preglycanaa/glycanml_majority_0.5.png> <./figures/gifflar/glycanml_majority_0.5.png> <./figures/glycangt/glycanml_majority_0.5.png> <./figures/scale_glycanml_majority_0.5.png>]) (./content/conclusion.tex)
 
 LaTeX Warning: Empty bibliography on input line 109.
 
@@ -1389,18 +1393,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 36947 strings out of 466867
- 689598 string characters out of 5400992
- 1608366 words of memory out of 5000000
- 65923 multiletter control sequences out of 15000+600000
+ 36950 strings out of 466867
+ 689644 string characters out of 5400992
+ 1613465 words of memory out of 5000000
+ 65925 multiletter control sequences out of 15000+600000
  684487 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 92i,10n,117p,1027b,2091s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 92i,12n,117p,1178b,2091s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmbi.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on build/main.pdf (12 pages, 2606541 bytes).
+Output written on build/main.pdf (12 pages, 2609816 bytes).
 PDF statistics:
- 236 PDF objects out of 1000 (max. 8388607)
- 174 compressed objects within 2 object streams
- 39 named destinations out of 1000 (max. 500000)
+ 237 PDF objects out of 1000 (max. 8388607)
+ 175 compressed objects within 2 object streams
+ 40 named destinations out of 1000 (max. 500000)
  226 words of extra memory for PDF output out of 10000 (max. 10000000)
 

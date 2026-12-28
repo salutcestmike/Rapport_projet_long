@@ -5,7 +5,7 @@
             Les \textit{embeddings} extraits ont été visualisés à l'aide d'une projection t-SNE, avec au préalable une réduction de dimension par analyse en composantes principales (PCA). La coloration des projections en fonction des monosaccharides majoritaires de chaque glycane montre que les glycans se regroupe selon leur composition. Cette observation suggère que les modèles capturent une partie de l'information liée à l'identité des monosaccharides qui composent les glycanes.
         }
 
-        \begin{figure}[htbp]
+        \begin{figure}[h]
             \centering
         
             \begin{minipage}{0.48\textwidth}
@@ -65,7 +65,7 @@
             Ainsi, des tests de corrélation de Pearson et de Spearman ont été réalisés entre les matrices de distances cosinus et WL. Les corrélations sont modérées avec des coefficients autour de  0,35 et toutes significatives. Ces résultats suggèrent que les représentations apprises par les modèles gardent une certaine information structurelle même si elles ne capturent pas toutes les similarités mesurées par la distance WL.
         }
 
-        \begin{table}[h]
+        \begin{table}[htbp]
             \centering
             \begin{tabular}{ccc}
                 \toprule
@@ -81,7 +81,46 @@
         \end{table}
 
     \subsection{Evaluation de la qualité des embeddings sur la prédiction des propriétés biologiques des glycanes}
-
+        \par{
+            L'objectif est d'évaluer la quantité d'information capturée par les embeddings générés par les différents modèles. Pour cela, quatre tâches de prédiction ont été considérées : la classification taxonomique, la prédiction de la glycosylation, l'évaluation de l'immunogénicité et la prédiction des interactions protéine-glycane. Ces tâches ont été réalisées à l'aide d'un perceptron multicouche (Multilayer Perceptron, MLP) relativement simple (2 couches cachées avec moins de 300 000 paramètres). Ce choix permet de limiter l'influence de l'architecture du modèle de prédiction sur les performances obtenues, afin d'évaluer plus directement la qualité des représentations apprises par les différents modèles.
+        }
+        \begin{table}[htbp]
+            \centering
+            \begin{tabular}{lccc}
+                \toprule
+                & \shortstack{Gifflar}
+                & \shortstack{PreGlycanAA}
+                & \shortstack{GlycanGT}
+                \\
+                \midrule
+                Domain (Macro-F1)       & \textbf{0.484} & 0.482 & 0.482 \\
+                Kingdom (Macro-F1)          & 0.348 & 0.398 & \textbf{0.434} \\
+                Phylum (Macro-F1) & 0.163 & 0.180 & \textbf{0.192} \\
+                Class (Macro-F1)         & 0.088 & \textbf{0.114} & 0.096 \\
+                Order (Macro-F1)          & 0.057 & \textbf{0.082} & 0.068 \\
+                Familly (Macro-F1)        & 0.035 & \textbf{0.044} & 0.040 \\
+                Genus (Macro-F1)          & 0.019 & \textbf{0.031} & 0.024 \\
+                Species (Macro-F1)         & 0.011 & \textbf{0.016} & 0.012 \\
+                Immunogenicity (Macro-AUPRC) & 0.791 & 0.796 & \textbf{0.874} \\
+                Glycosylation (Macro-F1)  & 0.872 & \textbf{0.968} & 0.951 \\
+                Interaction (Macro-F1)  & 0.32 & \textbf{0.34} & 0.33 \\
+                \bottomrule
+            \end{tabular}
+            \caption{Performances des modèles sur les différentes tâches de prédiction.}
+            \label{tab:performances_modeles}
+        \end{table}
+        \par{
+            Les performances obtenues à partir des différents embeddings sont globalement similaires. Elles restent inférieures à celles rapportées dans la littérature, ce qui peut notamment s'expliquer par l'absence de fine-tuning des modèles et par la simplicité du réseau de neurones utilisé pour les tâches de prédiction.
+        }
+        \par{
+            À première vue, PreGlycanAA semble produire des représentations plus informatives, avec de meilleures performances sur plusieurs tâches, notamment la classification taxonomique à différents niveaux. Toutefois, les scores restent faibles pour la majorité des niveaux taxonomiques (phylum, class, ordrer, familly, genus et species). Ces résultats ne permettent donc pas de conclure que les embeddings capturent suffisamment d'informations pour réaliser efficacement ces prédictions.
+        }
+        \par{
+            Ainsi, bien que PreGlycanAA présente un avantage relatif dans cette comparaison, il est difficile d'établir une réelle supériorité entre les représentations sans approfondir leur évaluation et tenir compte des différences de protocoles expérimentaux avec ceux de la littérature.
+        }
+        \par{
+            De plus, les résultats obtenus avec GlycanGT doivent être interprétés avec une certaine prudence puisque le modèle n'a pas été ré-entraîné.
+        }
     \subsection{Analyse des jeux de données et améliorations}
-        
+
     

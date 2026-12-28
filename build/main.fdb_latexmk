@@ -1,11 +1,12 @@
 # Fdb version 4
-["biber build/main"] 1798287592.41094 "build/main.bcf" "build/main.bbl" "build/main" 1798294088.29734 0
-  "build/main.bcf" 1798294088.18305 107754 dbfd23ff33822f9b453feba8b7445b0b "pdflatex"
+["biber build/main"] 0 "build/main.bcf" "build/main.bbl" "build/main" 1798483806.68284 -1
+  "build/main.bcf" 1798483806.60462 107754 dbfd23ff33822f9b453feba8b7445b0b "pdflatex"
+  "content/references.bib" 1798283948 6546 aa21169b3f80a92894334d5d469cd82d ""
   (generated)
   "build/main.bbl"
   "build/main.blg"
   (rewritten before read)
-["pdflatex"] 1798294084.88193 "/home/etudiant/Documents/M2/Rapport_projet_long/main.tex" "build/main.pdf" "main" 1798294088.29771 0
+["pdflatex"] 1798483803.3028 "/home/etudiant/Documents/M2/Rapport_projet_long/main.tex" "build/main.pdf" "main" 1798483806.68309 0
   "/home/etudiant/Documents/M2/Rapport_projet_long/main.tex" 1798294068.32508 2449 fce36fd5c69c99a3a931efba9fbde36b ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf-pc.enc" 1698694482 3136 bbe665bd0bb471a2da1e8fd326cff9fa ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc" 1698694482 2914 fdbc4a54b9bc76f4551b5303f2737d33 ""
@@ -218,15 +219,15 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1798284044 5646607 67287e6c54cd3c84511d44881531845b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1798284093 3675873 919571e939f2975422e57fb646fc6d5b ""
   "/usr/local/texlive/2026/texmf.cnf" 1798284034.79856 455 5b996dcaa0eb4ef14a83b026bc0a008c ""
-  "build/main.aux" 1798294088.17705 8408 d661fe22ab56e87317086a72cb79819b "pdflatex"
+  "build/main.aux" 1798483806.59962 8731 21e4f42a32dac512e2218b52f19c9524 "pdflatex"
   "build/main.bbl" 1798287595.25454 466 76d65a242ec496c9b4361af646ff12cb "biber build/main"
-  "build/main.out" 1798294088.17905 3082 c296b143d6f483c6b05d25f397638cf9 "pdflatex"
-  "build/main.run.xml" 1798294088.1841 2343 20e3db01a84510c767e44cc6b56d341e "pdflatex"
-  "build/main.toc" 1798294088.1841 1725 a5c4e49ad54dcfa1862a2701f4ecbe27 "pdflatex"
+  "build/main.out" 1798483806.60162 3082 c296b143d6f483c6b05d25f397638cf9 "pdflatex"
+  "build/main.run.xml" 1798483806.60523 2343 20e3db01a84510c767e44cc6b56d341e "pdflatex"
+  "build/main.toc" 1798483806.60523 1725 2ff9d040430f373d36b672887d2390e0 "pdflatex"
   "content/conclusion.tex" 1798283948 22 a94a31fb7a7ca2df842019707b5530a5 ""
   "content/introduction.tex" 1798294077.84104 3606 703536a73348153cbdc8fca0bac5ef2f ""
-  "content/methodes.tex" 1798294079.30004 14110 3c8a3f3b61bb026557dda1f34d42167c ""
-  "content/resultats.tex" 1798294081.12165 5043 23c9cab7bd96b459e568bc5ccd4a641f ""
+  "content/methodes.tex" 1798481747.09398 14349 65e4c0d84c82e0e078824ad1d6cceb05 ""
+  "content/resultats.tex" 1798483803.14821 8549 fb7d913873f5e1b71abe69c18f91a1e4 ""
   "content/resume.tex" 1798283948 66 be3edb518d62ba59975f3b4322baf13d ""
   "figures/gifflar.png" 1798283948 129420 ef299649ebb6c20e8ea7b6bf3d3ec9ed ""
   "figures/gifflar/glycanml_majority_0.5.png" 1798293017.28954 172485 f5451518031052a10cd2f7fc3aaf9236 ""

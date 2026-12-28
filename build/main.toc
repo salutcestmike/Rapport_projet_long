@@ -12,7 +12,7 @@
 \contentsline {subsection}{\numberline {2.3}Méthode d'évaluation}{7}{subsection.2.3}%
 \contentsline {section}{\numberline {3}Résultats et discussion}{7}{section.3}%
 \contentsline {subsection}{\numberline {3.1}Extraction des \textit {embeddings} et comparaison avec les distances de Weisfeiler-Lehman}{7}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Evaluation de la qualité des embeddings sur la prédiction des propriétés biologiques des glycanes}{9}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.2}Evaluation de la qualité des embeddings sur la prédiction des propriétés biologiques des glycanes}{8}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Analyse des jeux de données et améliorations}{9}{subsection.3.3}%
 \contentsline {section}{\numberline {4}Conclusions}{9}{section.4}%
 \contentsline {section}{\numberline {5}Références}{9}{section.5}%
