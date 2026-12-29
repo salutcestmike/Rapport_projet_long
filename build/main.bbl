@@ -16,5 +16,463 @@
   {}
 \endgroup
 
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{schnaar2016glycobiology}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=06d60834feb959b58290d3aafb5eec21}{%
+           family={Schnaar},
+           familyi={S\bibinitperiod},
+           given={Ronald\bibnamedelima L.},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{06d60834feb959b58290d3aafb5eec21}
+      \strng{fullhash}{06d60834feb959b58290d3aafb5eec21}
+      \strng{fullhashraw}{06d60834feb959b58290d3aafb5eec21}
+      \strng{bibnamehash}{06d60834feb959b58290d3aafb5eec21}
+      \strng{authorbibnamehash}{06d60834feb959b58290d3aafb5eec21}
+      \strng{authornamehash}{06d60834feb959b58290d3aafb5eec21}
+      \strng{authorfullhash}{06d60834feb959b58290d3aafb5eec21}
+      \strng{authorfullhashraw}{06d60834feb959b58290d3aafb5eec21}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Leukocyte Biology}
+      \field{number}{6}
+      \field{title}{Glycobiology simplified: diverse roles of glycan recognition in inflammation}
+      \field{volume}{99}
+      \field{year}{2016}
+      \field{pages}{825\bibrangedash 838}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1189/jlb.3RI0116-021R
+      \endverb
+    \endentry
+    \entry{xu2024glycanml}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=ac61be29759ad593d29c986a8dd05e62}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Minghao},
+           giveni={M\bibinitperiod}}}%
+        {{hash=a141858f6d0074cda5b1e4d1c86f8c78}{%
+           family={Geng},
+           familyi={G\bibinitperiod},
+           given={Yunteng},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=311628bb2063e38531a69c0e93da8787}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Yihang},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=6ed7250c8206a02238c2bbe323cde792}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Ling},
+           giveni={L\bibinitperiod}}}%
+        {{hash=541194db9dac70af45a28c067d289c8d}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Jian},
+           giveni={J\bibinitperiod}}}%
+        {{hash=617c3dfefd9eb92b86137977ec96fa36}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Wentao},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{fullhash}{e27354ec8608445b692231af5afb84d0}
+      \strng{fullhashraw}{e27354ec8608445b692231af5afb84d0}
+      \strng{bibnamehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{authorbibnamehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{authornamehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{authorfullhash}{e27354ec8608445b692231af5afb84d0}
+      \strng{authorfullhashraw}{e27354ec8608445b692231af5afb84d0}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2405.16206}
+      \field{title}{{GlycanML}: A Multi-Task and Multi-Structure Benchmark for Glycan Machine Learning}
+      \field{year}{2024}
+    \endentry
+    \entry{xu2025glycanaa}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=ac61be29759ad593d29c986a8dd05e62}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Minghao},
+           giveni={M\bibinitperiod}}}%
+        {{hash=11d1edc1df41d445dda3f713760f29e2}{%
+           family={Song},
+           familyi={S\bibinitperiod},
+           given={Jiaze},
+           giveni={J\bibinitperiod}}}%
+        {{hash=0d174c761e7c4c13874e982421881b8b}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Keming},
+           giveni={K\bibinitperiod}}}%
+        {{hash=56817b988a53ad3e8444afcc8403f2b1}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xiangxin},
+           giveni={X\bibinitperiod}}}%
+        {{hash=f6c0b53300ebf4c432dfa05ee736c54c}{%
+           family={Cui},
+           familyi={C\bibinitperiod},
+           given={Bin},
+           giveni={B\bibinitperiod}}}%
+        {{hash=617c3dfefd9eb92b86137977ec96fa36}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Wentao},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{fullhash}{8b25ba751621497f534f9caca563e58d}
+      \strng{fullhashraw}{8b25ba751621497f534f9caca563e58d}
+      \strng{bibnamehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{authorbibnamehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{authornamehash}{b576a5c1764f4673fea8b0252f902404}
+      \strng{authorfullhash}{8b25ba751621497f534f9caca563e58d}
+      \strng{authorfullhashraw}{8b25ba751621497f534f9caca563e58d}
+      \field{extraname}{2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2506.01376}
+      \field{title}{Modeling All-Atom Glycan Structures via Hierarchical Message Passing and Multi-Scale Pre-training}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2506.01376
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2506.01376
+      \endverb
+    \endentry
+    \entry{joeres2024gifflar}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=f6eee4245680730b8e41449e7f8029d8}{%
+           family={Joeres},
+           familyi={J\bibinitperiod},
+           given={Roman},
+           giveni={R\bibinitperiod}}}%
+        {{hash=66e24f83f188b684b526b6d4e3894a99}{%
+           family={Bojar},
+           familyi={B\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{12a9802af7a98acd8138d2d5efc20fe9}
+      \strng{fullhash}{12a9802af7a98acd8138d2d5efc20fe9}
+      \strng{fullhashraw}{12a9802af7a98acd8138d2d5efc20fe9}
+      \strng{bibnamehash}{12a9802af7a98acd8138d2d5efc20fe9}
+      \strng{authorbibnamehash}{12a9802af7a98acd8138d2d5efc20fe9}
+      \strng{authornamehash}{12a9802af7a98acd8138d2d5efc20fe9}
+      \strng{authorfullhash}{12a9802af7a98acd8138d2d5efc20fe9}
+      \strng{authorfullhashraw}{12a9802af7a98acd8138d2d5efc20fe9}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2409.13467}
+      \field{title}{Higher-Order Message Passing for Glycan Representation Learning}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2409.13467
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2409.13467
+      \endverb
+    \endentry
+    \entry{kitani2026glycangt}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=c2e0ea1d874535e9b5a04baffb739e87}{%
+           family={Kitani},
+           familyi={K\bibinitperiod},
+           given={Akihiro},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \strng{fullhash}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \strng{fullhashraw}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \strng{bibnamehash}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \strng{authorbibnamehash}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \strng{authornamehash}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \strng{authorfullhash}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \strng{authorfullhashraw}{e00220ef4bd358af398bf8f7cf6f78e3}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Bioinformatics}
+      \field{title}{{GlycanGT}: A Pretrained Graph Transformer Framework for Glycan Graph Representation and Generative Learning}
+      \field{year}{2026}
+    \endentry
+    \entry{kim2022tokengt}{inproceedings}{}{}
+      \name{author}{7}{}{%
+        {{hash=92321658d9245268b5a542a47334f2df}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Jinwoo},
+           giveni={J\bibinitperiod}}}%
+        {{hash=d46857e94edbac7d112f7acb97c44b9a}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Tien\bibnamedelima Dat},
+           giveni={T\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=faae5faa82eb8222ab5521fc99eae28d}{%
+           family={Min},
+           familyi={M\bibinitperiod},
+           given={Seonwoo},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c954f9ddc91cacfd8ddb1c710b949baa}{%
+           family={Cho},
+           familyi={C\bibinitperiod},
+           given={Sungjun},
+           giveni={S\bibinitperiod}}}%
+        {{hash=a9c141466e66bfd3534a0f787c0d8ed5}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Moontae},
+           giveni={M\bibinitperiod}}}%
+        {{hash=d09ea8631bf43468107b5ef02c5195aa}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Honglak},
+           giveni={H\bibinitperiod}}}%
+        {{hash=55cdae98e2ff30fba85a5ecb99c50f9e}{%
+           family={Hong},
+           familyi={H\bibinitperiod},
+           given={Seunghoon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6f3a86fe364dd76dfcc163ce26db3ff0}
+      \strng{fullhash}{944cf5a2a7fd5a594081fbfcf08254de}
+      \strng{fullhashraw}{944cf5a2a7fd5a594081fbfcf08254de}
+      \strng{bibnamehash}{6f3a86fe364dd76dfcc163ce26db3ff0}
+      \strng{authorbibnamehash}{6f3a86fe364dd76dfcc163ce26db3ff0}
+      \strng{authornamehash}{6f3a86fe364dd76dfcc163ce26db3ff0}
+      \strng{authorfullhash}{944cf5a2a7fd5a594081fbfcf08254de}
+      \strng{authorfullhashraw}{944cf5a2a7fd5a594081fbfcf08254de}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Advances in Neural Information Processing Systems (NeurIPS)}
+      \field{note}{arXiv:2207.02505}
+      \field{title}{Pure Transformers are Powerful Graph Learners}
+      \field{year}{2022}
+    \endentry
+    \entry{yamada2020glycosmos}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=4cdecf0e5e60c3ed7c81bb5f61b2a055}{%
+           family={Yamada},
+           familyi={Y\bibinitperiod},
+           given={Issaku},
+           giveni={I\bibinitperiod}}}%
+        {{hash=aaec19229378ae3a9397c0c28ab8c886}{%
+           family={Shiota},
+           familyi={S\bibinitperiod},
+           given={Masaaki},
+           giveni={M\bibinitperiod}}}%
+        {{hash=97a3d67e3a187eda05f7186e0d1267cc}{%
+           family={Shinmachi},
+           familyi={S\bibinitperiod},
+           given={Daisuke},
+           giveni={D\bibinitperiod}}}%
+        {{hash=b0d1f157cd16bf4f8407917a5abb0579}{%
+           family={Ono},
+           familyi={O\bibinitperiod},
+           given={Tamiko},
+           giveni={T\bibinitperiod}}}%
+        {{hash=0ccc126c6c63d7c0d8658875df0193c8}{%
+           family={Tsuchiya},
+           familyi={T\bibinitperiod},
+           given={Shinichiro},
+           giveni={S\bibinitperiod}}}%
+        {{hash=73989191b774cf889e44c22d0ec7e5f5}{%
+           family={Hosoda},
+           familyi={H\bibinitperiod},
+           given={Masae},
+           giveni={M\bibinitperiod}}}%
+        {{hash=1c8bf91e095efa6e48b2a91824a8a3e0}{%
+           family={Fujita},
+           familyi={F\bibinitperiod},
+           given={Akihiro},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d185d6ce64f4590c827d87da191d876c}{%
+           family={Aoki},
+           familyi={A\bibinitperiod},
+           given={Nobuyuki\bibnamedelima P.},
+           giveni={N\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=d0a50a077d1d0494fd4b442ad018f634}{%
+           family={Watanabe},
+           familyi={W\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=b8e11f102b3e2238f6947763fc91b9fa}{%
+           family={Fujita},
+           familyi={F\bibinitperiod},
+           given={Noriaki},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{53ceb29c23e6f512ef8bc4fa7cacbc72}
+      \strng{fullhash}{0a797a7f73f0d70f012c242031a1732f}
+      \strng{fullhashraw}{0a797a7f73f0d70f012c242031a1732f}
+      \strng{bibnamehash}{53ceb29c23e6f512ef8bc4fa7cacbc72}
+      \strng{authorbibnamehash}{53ceb29c23e6f512ef8bc4fa7cacbc72}
+      \strng{authornamehash}{53ceb29c23e6f512ef8bc4fa7cacbc72}
+      \strng{authorfullhash}{0a797a7f73f0d70f012c242031a1732f}
+      \strng{authorfullhashraw}{0a797a7f73f0d70f012c242031a1732f}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Methods}
+      \field{title}{The {GlyCosmos} Portal: a unified and comprehensive web resource for the glycosciences}
+      \field{volume}{17}
+      \field{year}{2020}
+      \field{pages}{649\bibrangedash 650}
+      \range{pages}{2}
+      \verb{doi}
+      \verb 10.1038/s41592-020-0879-8
+      \endverb
+    \endentry
+    \entry{joeres2023glyles}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f6eee4245680730b8e41449e7f8029d8}{%
+           family={Joeres},
+           familyi={J\bibinitperiod},
+           given={Roman},
+           giveni={R\bibinitperiod}}}%
+        {{hash=66e24f83f188b684b526b6d4e3894a99}{%
+           family={Bojar},
+           familyi={B\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=219987cecf566309bddf075b8d47f82f}{%
+           family={Kalinina},
+           familyi={K\bibinitperiod},
+           given={Olga\bibnamedelima V.},
+           giveni={O\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+      }
+      \strng{namehash}{06cf7a10747f6c594c75d3401032925a}
+      \strng{fullhash}{06cf7a10747f6c594c75d3401032925a}
+      \strng{fullhashraw}{06cf7a10747f6c594c75d3401032925a}
+      \strng{bibnamehash}{06cf7a10747f6c594c75d3401032925a}
+      \strng{authorbibnamehash}{06cf7a10747f6c594c75d3401032925a}
+      \strng{authornamehash}{06cf7a10747f6c594c75d3401032925a}
+      \strng{authorfullhash}{06cf7a10747f6c594c75d3401032925a}
+      \strng{authorfullhashraw}{06cf7a10747f6c594c75d3401032925a}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Cheminformatics}
+      \field{title}{{GlyLES}: Grammar-based Parsing of Glycans from {IUPAC}-condensed to {SMILES}}
+      \field{volume}{15}
+      \field{year}{2023}
+      \field{pages}{37}
+      \range{pages}{1}
+    \endentry
+    \entry{vieira2024medium}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=42da7023aef4044f0b9965a3c10815da}{%
+           family={Vieira},
+           familyi={V\bibinitperiod},
+           given={Luiz\bibnamedelima C.},
+           giveni={L\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=a90ba14145c50222b241671dfef3ccad}{%
+           family={Handojo},
+           familyi={H\bibinitperiod},
+           given={Morgan\bibnamedelima L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=8e86aa1915156f8016600d977acef303}{%
+           family={Wilke},
+           familyi={W\bibinitperiod},
+           given={Claus\bibnamedelima O.},
+           giveni={C\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{232a61bb63bc9b859600598ca13f6219}
+      \strng{fullhash}{232a61bb63bc9b859600598ca13f6219}
+      \strng{fullhashraw}{232a61bb63bc9b859600598ca13f6219}
+      \strng{bibnamehash}{232a61bb63bc9b859600598ca13f6219}
+      \strng{authorbibnamehash}{232a61bb63bc9b859600598ca13f6219}
+      \strng{authornamehash}{232a61bb63bc9b859600598ca13f6219}
+      \strng{authorfullhash}{232a61bb63bc9b859600598ca13f6219}
+      \strng{authorfullhashraw}{232a61bb63bc9b859600598ca13f6219}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{bioRxiv}
+      \field{title}{Medium-sized protein language models perform well at transfer learning on realistic datasets}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1101/2024.11.22.624936
+      \endverb
+    \endentry
+    \entry{shervashidze2011wl}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=23497b31a021c2543718505ff30158c5}{%
+           family={Shervashidze},
+           familyi={S\bibinitperiod},
+           given={Nino},
+           giveni={N\bibinitperiod}}}%
+        {{hash=7716daa9abe2da8fb7fcf652e434a9e9}{%
+           family={Schweitzer},
+           familyi={S\bibinitperiod},
+           given={Pascal},
+           giveni={P\bibinitperiod}}}%
+        {{hash=7c579cea3be4bceac1071658d55eca80}{%
+           family={Leeuwen},
+           familyi={L\bibinitperiod},
+           given={Erik\bibnamedelima Jan},
+           giveni={E\bibinitperiod\bibinitdelim J\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=c2f239e3cf9c48b72ce5f4ca9b5e478e}{%
+           family={Mehlhorn},
+           familyi={M\bibinitperiod},
+           given={Kurt},
+           giveni={K\bibinitperiod}}}%
+        {{hash=b056d3926c62e1c07a1c152a24c13085}{%
+           family={Borgwardt},
+           familyi={B\bibinitperiod},
+           given={Karsten\bibnamedelima M.},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{4d839c8f398e98df04aeaa482ac3696e}
+      \strng{fullhash}{7f01b0880adf3f9b888f50eaf517e9b6}
+      \strng{fullhashraw}{7f01b0880adf3f9b888f50eaf517e9b6}
+      \strng{bibnamehash}{4d839c8f398e98df04aeaa482ac3696e}
+      \strng{authorbibnamehash}{4d839c8f398e98df04aeaa482ac3696e}
+      \strng{authornamehash}{4d839c8f398e98df04aeaa482ac3696e}
+      \strng{authorfullhash}{7f01b0880adf3f9b888f50eaf517e9b6}
+      \strng{authorfullhashraw}{7f01b0880adf3f9b888f50eaf517e9b6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Machine Learning Research}
+      \field{title}{Weisfeiler-Lehman Graph Kernels}
+      \field{volume}{12}
+      \field{year}{2011}
+      \field{pages}{2539\bibrangedash 2561}
+      \range{pages}{23}
+    \endentry
+  \enddatalist
+\endrefsection
 \endinput
 

@@ -22,7 +22,7 @@
                 L'encodage se fait par un mécanisme de \textit{message passing} hiérarchique, basé sur des convolutions de graphes relationnelles (\textit{Relational Graph Convolution} ou RGConv). L'information est propagée successivement d'abord entre les atomes, puis entre les atomes et les monosaccharides, et pour finir entre les monosaccharides. Cette structure permet de construire une représentation gardant les caractéristiques locales et la structure globale des glycanes.
             }
             \par{
-                Le modèle utilisé dans le projet se nomme PreGlycanAA, qui est une version pré-entrainable du modèle. L'apprentissage est auto-supervisé en masquant aléatoirement certains atomes et certains monosaccharides, puis à demander au modèle de retrouver leurs identités à partir du contexte structural. C'est en utilisant ce modèle plutôt que GlycanAA qu'on extrait les \textit{embeddings} des glycanes.
+                Le modèle utilisé dans le projet se nomme PreGlycanAA, qui est une version pré-entrainable du modèle. L'apprentissage est auto-supervisé en masquant aléatoirement certains atomes et certains monosaccharides, puis en demandant au modèle de retrouver leurs identités à partir du contexte structural. C'est en utilisant ce modèle plutôt que GlycanAA qu'on extrait les \textit{embeddings} des glycanes.
             }
         \newpage
         \subsubsection{GIFFLAR}
@@ -48,13 +48,13 @@
                 GlycanGT (\textit{Glycan Graph Transformer}) est une architecture reposant sur les Transformers adaptée à la représentation des structures de glycanes sous forme de graphes. Il utilise un mécanisme d'attention (\textit{self-attention}) permettant de modéliser directement les relations entre les différents éléments du graphe.
             }
             \par{
-                Les glycanes sont représentés par leurs monosaccharides qui correspondent aux nœuds du graphe et par leurs liaisons glycosidiques qui correspondent aux arêtes. Ces deux éléments sont distingu. Les nœuds et les arêtes sont représentés sous forme vectorielle et sont ensuite traités par plusieurs couches de Transformer.
+                Les glycanes sont représentés par leurs monosaccharides qui correspondent aux nœuds du graphe et par leurs liaisons glycosidiques qui correspondent aux arêtes. Les nœuds et les arêtes sont représentés sous forme vectorielle et sont ensuite traités par plusieurs couches de Transformer.
             }
             \begin{figure}[h!]
                 \centering
                 \includegraphics[scale=0.8]{figures/glycangt.jpg}
                 \caption{
-                    Les glycanes sont représentés sous forme de graphes dans lesquels les monosaccharides correspondent à des tokens de nœuds et les liaisons à des tokens d'arêtes. Ces tokens sont traités par un \textit{Tokenized Graph Transformer} (TokenGT). L'embedding de chaque token est construit comme la somme de trois éléments : (1) les embeddings des tokens, (2) les identifiants des nœuds et (3) les identifiants de type, indiquant si un token correspond à un nœud ou à une arête. Les embeddings sont ensuite transmis aux couches de l'encodeur Transformer afin d'apprendre des représentations des graphes de glycanes.
+                    Les glycanes sont représentés sous forme de graphes dans lesquels les monosaccharides correspondent à des tokens de nœuds et les liaisons à des tokens d'arêtes. Ces tokens sont traités par un \textit{Tokenized Graph Transformer\textsuperscript{\cite{kim2022tokengt}}} (TokenGT). L'embedding de chaque token est construit comme la somme de trois éléments : (1) les embeddings des tokens, (2) les identifiants des nœuds et (3) les identifiants de type, indiquant si un token correspond à un nœud ou à une arête. Les embeddings sont ensuite transmis aux couches de l'encodeur Transformer afin d'apprendre des représentations des graphes de glycanes.
                 }
                 \label{fig:glycangt}
             \end{figure}
@@ -64,7 +64,7 @@
 
     \subsection{Jeux de données utilisés}
         \par{
-            Le jeu d'entraînement utilisé dans ce projet a été constitué par Tancrède Salotti. Les glycanes de ce jeu proviennent de la base de données Glycosmos, dont les glycanes avec des notations IUPAC et WURCS ambigus ainsi que les doublons ont été retirés. Au total le jeu de données d'entraînement compte donc 73 774 glycanes.
+            Le jeu d'entraînement utilisé dans ce projet a été constitué par Tancrède Salotti. Les glycanes de ce jeu proviennent de la base de données Glycosmos\textsuperscript{\cite{yamada2020glycosmos}}, dont les glycanes avec des notations IUPAC et WURCS ambigus ainsi que les doublons ont été retirés. Au total le jeu de données d'entraînement compte donc 73 774 glycanes.
         }
 
         \begin{figure}[h!]
@@ -77,7 +77,7 @@
         \end{figure}
 
         \par{
-            Les jeux de données d'évaluation proviennent du benchmark GlycanML. Ces derniers ont été filtrés en retirant les glycanes dont l'IUPAC ne pouvait pas être reconnu par la bibliothèque GlyLES, qui utilisé pour construire des graphes de glycanes par le modèle Gifflar. Il y a donc un jeu de données pour la prédiction taxonomique (9 266 glycanes annotés uniques reconnaissables par GlyLES), pour la prédiciton des propriétés (immunogénicité avec 1 061 et glycosilation avec 1 541 glycanes annotés uniques reconnaissables par GlyLES) et pour la prédiction des intéractions protéine-glycane (875 glycanes uniques reconnaissables par GlyLES et 1 392 protéines, pour un total de 555 707 intéractions rensignées).  Les modèles PreGlycanAA et Gifflar ont été ré-entraînés sur le même jeu de données tandis que les poids originaux de GlycanGT on été utilisés, étant donné l'absence de module d'entraînement disponible. Toutefois, les embeddings produits par les modèles ont été évalués sur les mêmes jeux de données de GlycanML.
+            Les jeux de données d'évaluation proviennent du benchmark GlycanML. Ces derniers ont été filtrés en retirant les glycanes dont l'IUPAC ne pouvait pas être reconnu par la bibliothèque GlyLES\textsuperscript{\cite{joeres2023glyles}}, qui est utilisé pour construire des graphes de glycanes par le modèle Gifflar. Il y a donc un jeu de données pour la prédiction taxonomique (9 266 glycanes annotés uniques reconnaissables par GlyLES), pour la prédiciton des propriétés (immunogénicité avec 1 061 et glycosilation avec 1 541 glycanes annotés uniques reconnaissables par GlyLES) et pour la prédiction des intéractions protéine-glycane (875 glycanes uniques reconnaissables par GlyLES et 1 392 protéines, pour un total de 555 707 intéractions rensignées).  Les modèles PreGlycanAA et Gifflar ont été ré-entraînés sur le même jeu de données tandis que les poids originaux de GlycanGT on été utilisés, étant donné l'absence de module d'entraînement disponible. Toutefois, les \textit{embeddings} produits par les modèles ont été évalués sur les mêmes jeux de données de GlycanML.
         }
 
         \par{
@@ -180,10 +180,11 @@
         \caption{
             Répartition des classes pour chaque tâche de prédiction taxonomique.
         }
+        \label{fig:analysis}
         \end{figure}
     
     \newpage
     \subsection{Méthode d'évaluation}
         \par{
-            Afin d'évaluer la quantité d'information capturée par les embeddings produit par les différents modèles, un réseau de neuronnes très simpliste (2 couches cachées, moins de 100 000 paramètres) a été utilisé sur les différentes tâches de prédiction. Pour les intéractions protéine-glycane, les embeddings des protéines de GlycanML ont été extrait avec un modèle ESM-C pré-entraîné avec 300 millions de paramètres. Ces embeddings ont été concaténés avec ceux des glycanes et normalisées afin de prédire les intéractions. 
+            Afin d'évaluer la quantité d'information capturée par les embeddings produit par les différents modèles, un réseau de neuronnes très simpliste (2 couches cachées, moins de 100 000 paramètres) a été utilisé sur les différentes tâches de prédiction. Pour les intéractions protéine-glycane, les embeddings des protéines de GlycanML ont été extrait avec un modèle ESM-C\textsuperscript{\cite{vieira2024medium}} pré-entraîné avec 300 millions de paramètres. Ces embeddings ont été concaténés avec ceux des glycanes et normalisées afin de prédire les intéractions. 
         }

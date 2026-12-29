@@ -14,6 +14,7 @@
 \contentsline {subsection}{\numberline {3.1}Extraction des \textit {embeddings} et comparaison avec les distances de Weisfeiler-Lehman}{7}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Evaluation de la qualité des embeddings sur la prédiction des propriétés biologiques des glycanes}{8}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Analyse des jeux de données et améliorations}{9}{subsection.3.3}%
-\contentsline {section}{\numberline {4}Conclusions}{9}{section.4}%
-\contentsline {section}{\numberline {5}Références}{9}{section.5}%
-\babel@toc {english}{}\relax 
+\contentsline {subsubsection}{\numberline {3.3.1}Déséquilibre des classes}{9}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}Composition du jeu d'entraînement}{10}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}Limites et pistes d'amélioration}{10}{subsubsection.3.3.3}%
+\contentsline {section}{\numberline {4}Conclusion}{11}{section.4}%

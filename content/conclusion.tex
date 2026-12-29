@@ -1,1 +1,9 @@
-\section{Conclusions}
+\section{Conclusion}
+
+    \par{
+        Ce projet a comparé trois modèles de représentation des glycanes, PreGlycanAA, Gifflar et GlycanGT, à partir d'embeddings figés évalués avec un MLP sur les tâches de GlycanML. Les trois modèles capturent une partie de l'information structurale des glycanes et les projections t-SNE arrivent à regrouper la plupart des glycanes selon leur composition, et les distances cosinus entre embeddings sont modérément corrélées aux distances de Weisfeiler-Lehman (coefficients autour de 0,35).
+    }
+
+    \par{
+        Les performances sont globalement similaires, PreGlycanAA obtenant les meilleurs scores sur la majorité des tâches, mais les écarts restent faibles et doivent être interprétés avec prudence surtout que GlycanGT n'a pas été ré-entraîné. Les scores sont faibles pour la plupart des tâches taxonomiques et pour les interactions protéine-glycane, ce qui s'explique en grande partie par le déséquilibre des classes et la simplicité du protocole d'évaluation plutôt que par un modèle sépcifique. Un rééquilibrage des données et un meilleur encodage des interactions protéine-glycane sont à considérer pour améliorer les performances.
+    }

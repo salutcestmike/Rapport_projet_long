@@ -54,7 +54,7 @@
         \end{figure}
 
         \par{
-            Pour d'évaluer la capacité des modèles à représenter les similarités entre glycanes, les distances cosinus entre chaque paire d'\textit{embeddings} ont été calculées. Les matrices de distances obtenues ont ensuite été comparées à des distances calculées directement à partir des graphes comme la distance de Weisfeiler-Lehman (WL).
+            Pour d'évaluer la capacité des modèles à représenter les similarités entre glycanes, les distances cosinus entre chaque paire d'\textit{embeddings} ont été calculées. Les matrices de distances obtenues ont ensuite été comparées à des distances calculées directement à partir des graphes comme la distance de Weisfeiler-Lehman\textsuperscript{\cite{shervashidze2011wl}} (WL).
         }
 
         \par{
@@ -62,7 +62,7 @@
         }
 
         \par{
-            Ainsi, des tests de corrélation de Pearson et de Spearman ont été réalisés entre les matrices de distances cosinus et WL. Les corrélations sont modérées avec des coefficients autour de  0,35 et toutes significatives. Ces résultats suggèrent que les représentations apprises par les modèles gardent une certaine information structurelle même si elles ne capturent pas toutes les similarités mesurées par la distance WL.
+            Ainsi, des tests de corrélation de Pearson et de Spearman ont été réalisés entre les matrices de distances cosinus et WL. Les corrélations sont modérées avec des coefficients autour de  0,35 (Table~\ref{tab:correlations}) et toutes significatives. Ces résultats suggèrent que les représentations apprises par les modèles gardent une certaine information structurelle même si elles ne capturent pas toutes les similarités mesurées par la distance WL.
         }
 
         \begin{table}[htbp]
@@ -103,7 +103,7 @@
                 Species (Macro-F1)         & 0.011 & \textbf{0.016} & 0.012 \\
                 Immunogenicity (Macro-AUPRC) & 0.791 & 0.796 & \textbf{0.874} \\
                 Glycosylation (Macro-F1)  & 0.872 & \textbf{0.968} & 0.951 \\
-                Interaction (Macro-F1)  & 0.32 & \textbf{0.34} & 0.33 \\
+                Interaction (Macro-F1)  & 0.324 & \textbf{0.339} & 0.328 \\
                 \bottomrule
             \end{tabular}
             \caption{Performances des modèles sur les différentes tâches de prédiction.}
@@ -121,6 +121,79 @@
         \par{
             De plus, les résultats obtenus avec GlycanGT doivent être interprétés avec une certaine prudence puisque le modèle n'a pas été ré-entraîné.
         }
-    \subsection{Analyse des jeux de données et améliorations}
+        \par{
+            Quant à la tâche de prédiction des intéraction protéine-glycane, c'est une tâche compliquée et qui est très mal apprise par le MLP, malgré une pénalisation plus importantes sur les classes minoritaires lors de l'entraînement.
+        }
+        \begin{figure}[h]
+            \centering
+            \begin{minipage}{0.3\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/gifflar/custom_data/confusion_matrix_normalized.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {A};
+                \end{tikzpicture}
+            \end{minipage}
+            \hfill
+            \begin{minipage}{0.3\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/preglycanaa/custom_data/confusion_matrix_normalized.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {B};
+                \end{tikzpicture}
+            \end{minipage}
+            \hfill
+            \begin{minipage}{0.3\textwidth}
+                \centering
+                \begin{tikzpicture}
+                    \node[anchor=south west, inner sep=0] (img)
+                        {\includegraphics[width=\textwidth]{figures/glycangt/custom_data/confusion_matrix_normalized.png}};
+                    \node[anchor=north west, fill=white, draw=black, font=\bfseries,
+                          inner sep=1.5pt, xshift=0.1cm, yshift=0.5cm]
+                        at (img.south west) {B};
+                \end{tikzpicture}
+            \end{minipage}
+            \caption{
+                Matrices de confusion obtenues sur l'ensemble de test pour la prédiction des interactions protéine-glycane. (A) Gifflar, (B) PreGlycanAA et (C) GlycanGT. Les classes 0, 1, 2 et 3 correspondent respectivement à \textit{no\_or\_low\_signal}, \textit{weak\_interaction}, \textit{moderate\_interaction} et \textit{strong\_interaction}.
+                }
+                \label{fig:confusion_matrix}
+            \end{figure}
 
-    
+        \begin{figure}[h!]
+            \centering
+            \includegraphics[scale=0.5]{figures/gifflar/custom_data/proportion.png}
+            \caption{
+                Répartition des classes selon les jeux d'entrainement, de validation et de test pour la prédiction des intéractions protéine-glycane.
+            }
+            \label{fig:proportion_interaction}
+        \end{figure}
+    \subsection{Analyse des jeux de données et améliorations}
+        \subsubsection{Déséquilibre des classes}
+
+            \par{
+                L'analyse des jeux de données montre un fort déséquilibre des classes qui limite l'interprétation des performances. Pour la classification taxonomique (Figure~\ref{fig:analysis}), le nombre de classes augmente rapidement selon le niveau considéré. Les classes majoritaires \textit{Homo sapiens} et \textit{Escherichia coli} (Figure~\ref{fig:analysis}H) sont dominants et de nombreuses classes ne disposent que de très peu d'exemples, ce qui explique en partie les faibles scores de Macro-F1 obtenus pour les prédictions taxonomiques (Table~\ref{tab:performances_modeles}) car cette métrique donnant le même poids à chaque classe, y compris les plus rares.
+            }
+
+            \par{
+                Pour la prédiction des interactions protéine-glycane, la répartition des classes est également très déséquilibrée (Figure~\ref{fig:proportion_interaction}). En effet, la classe \textit{no\_or\_low\_signal} représente environ 74\% des exemples d'entraînement et environ 80\% de ceux du jeu de test, tandis que les classes \textit{moderate\_interaction} et \textit{strong\_interaction} n'en représentent chacune que quelques pourcents. Les matrices de confusion (Figure~\ref{fig:confusion_matrix}) montrent que pour les trois modèles, les classes extrêmes (\textit{no\_or\_low\_signal} et \textit{strong\_interaction}) sont les mieux reconnues alors que les classes intermédiaires (\textit{weak\_interaction} et \textit{moderate\_interaction}) sont très mal prédites et souvent confondues avec les classes voisines. Ce résultat est cohérent avec le fait que ces catégories sont issues d'une discrétisation des z-scores.
+            }
+
+        \subsubsection{Composition du jeu d'entraînement}
+            \par{
+                Le jeu d'entraînement présente lui aussi un biais de composition (Figure~\ref{fig:train_majority_0.5}). Le glucose est le monosaccharide majoritaire dans 43,7\% des glycanes. Les monosaccharides comme le mannose, le galactose ou la GlcNAc, sont beaucoup moins représentés. Les modèles ont donc été entraînés sur une distribution de glycanes qui n'est pas forcément représentative de celle des jeux d'évaluation de GlycanML.
+            }
+
+        \subsubsection{Limites et pistes d'amélioration}
+            \par{
+                Plusieurs limites du projet doivent être pris en compte. Le filtrage des glycanes non reconnus par GlyLES réduit la taille des jeux de GlycanML et les rend différents de ceux de la littérature ce qui explique en partie que les performances ne soient pas directement comparables. GlycanGT n'a pas été ré-entraîné sur le jeu commun, contrairement à PreGlycanAA et Gifflar. Les embeddings sont figés et évalués avec un MLP volontairement simple et sans \textit{fine-tuning}. Enfin, pour les interactions, les embeddings de protéines (ESM-C) sont simplement concaténés à ceux des glycanes là où d'autres méthodes peuvent être utilisées pour prédire les intéractions protéine-glycane.
+            }
+
+            \par{
+                Pour palier ces problèmes, il serait possible de compenser le déséquilibre des classes par un sur-échantillonnage ou en rééquilibrant les classes ou avec une pondération de la fonction de perte ou un regroupement des classes taxonomiques rares. De plus, créer les jeux d'entraînement, de validation et de test en prenant en compte la similarité structurale (par exemple avec les distances de Weisfeiler-Lehman) pourrait limiter les fuites d'information entre l'entraînement et le test. Par ailleurs, il serait intéressant de rééquilibrer le jeu de pré-entraînement pour réduire la proportion de glucose et pour réduire la redondance. Concernant la prédiction des intéractions protéine-glycane, remplacer la concaténation par un mécanisme d'attention entre protéine et glycane est envisageable.
+            }
+            
